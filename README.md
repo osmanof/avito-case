@@ -94,7 +94,7 @@ uv run python download_models.py
 
 Порядок запуска компонентов и параметры инференса описаны в [ensemble/README.md](ensemble/README.md).
 
-Результат сохраняется в `ensemble/neural_router/deployment/final/submission_neural_router.csv` в формате `chat_id,target_price`.
+Результат сохраняется в `ensemble/neural_router/deployment/final/answer.csv` в формате `chat_id,target_price`.
 
 ### Обучение
 
