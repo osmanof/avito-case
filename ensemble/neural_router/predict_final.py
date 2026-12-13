@@ -29,7 +29,7 @@ def score(frame,documents,root,settings):
 
 def main():
  p=argparse.ArgumentParser();p.add_argument('--config',default='ensemble/neural_router/config.yaml');p.add_argument('--features',required=True);p.add_argument('--documents',required=True);p.add_argument('--output',default='ensemble/neural_router/deployment/final');a=p.parse_args();settings=config(a.config);torch.set_num_threads(settings['threads']);frame=pd.read_pickle(a.features).reset_index(drop=True);docs=jsonl(a.documents);out=Path(a.output);out.mkdir(parents=True,exist_ok=True);z,pred,folds=score(frame,docs,Path(settings['output_dir']),settings)
- with open(out/'submission_neural_router.csv','w',newline='') as f:
+ with open(out/'answer.csv','w',newline='') as f:
   w=csv.writer(f);w.writerow(['chat_id','target_price']);w.writerows((d['chat_id'],p) for d,p in zip(docs,pred))
  with open(out/'candidate_scores.jsonl','w') as f:
   for r,v,fold in zip(frame.to_dict('records'),z,folds.T):f.write(json.dumps(dict(chat_id=r['chat_id'],vertical=r['vertical_label'],candidate=r['candidate'],score=float(v),fold_scores=fold.tolist()),ensure_ascii=False)+'\n')
