@@ -1,8 +1,19 @@
 import hashlib
 import json
 from pathlib import Path
+from typing import Any
 import torch
 from torch.utils.data import Dataset
+
+
+def build_inputs(tokenizer: Any, token_ids: list[int]) -> list[int]:
+    """Preserve RoBERTa single-sequence framing across Transformers versions."""
+    legacy_builder = getattr(tokenizer, "build_inputs_with_special_tokens", None)
+    if legacy_builder is not None:
+        return legacy_builder(token_ids)
+    if tokenizer.bos_token_id is None or tokenizer.eos_token_id is None:
+        raise ValueError("RoBERTa tokenizer must define BOS and EOS tokens.")
+    return [tokenizer.bos_token_id, *token_ids, tokenizer.eos_token_id]
 
 
 def windows(tokenizer, row, candidate, config):
@@ -14,7 +25,7 @@ def windows(tokenizer, row, candidate, config):
         raise ValueError('Candidate prefix leaves insufficient context; increase max_length or shorten external candidates')
     step = budget - config['window_overlap']; result = []
     for start in range(0, max(1, len(tokens)), step):
-        result.append(tokenizer.build_inputs_with_special_tokens(prefix + tokens[start:start + budget]))
+        result.append(build_inputs(tokenizer, prefix + tokens[start:start + budget]))
         if start + budget >= len(tokens): break
     return result
 
