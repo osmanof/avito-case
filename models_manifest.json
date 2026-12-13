@@ -1,0 +1,431 @@
+{
+  "repo_id": "osmanof/avito-case",
+  "revision": "872d0bad391462d2db6d30a2ddc0b64ed5eeb044",
+  "files": [
+    {
+      "path": "models/qwen_base/config.json",
+      "bytes": 727,
+      "sha256": "5beea1a4a34c62782bfb2f911c606741a3bab8f92d80a118fa053c28af12e8ba"
+    },
+    {
+      "path": "models/qwen_base/generation_config.json",
+      "bytes": 238,
+      "sha256": "835fffe355c9438e7a25be099b3fccaa98350b83451f9fd2d99512e74f1ade48"
+    },
+    {
+      "path": "models/qwen_base/model-00001-of-00003.safetensors",
+      "bytes": 3957900840,
+      "sha256": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6"
+    },
+    {
+      "path": "models/qwen_base/model-00002-of-00003.safetensors",
+      "bytes": 3987450520,
+      "sha256": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1"
+    },
+    {
+      "path": "models/qwen_base/model-00003-of-00003.safetensors",
+      "bytes": 99630640,
+      "sha256": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d"
+    },
+    {
+      "path": "models/qwen_base/model.safetensors.index.json",
+      "bytes": 32819,
+      "sha256": "d6c42883a895dfef5b0080ed2116a1bcd764f558406b98923d675978a1abf29c"
+    },
+    {
+      "path": "models/qwen_base/tokenizer.json",
+      "bytes": 11422654,
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    },
+    {
+      "path": "models/qwen_base/tokenizer_config.json",
+      "bytes": 9377,
+      "sha256": "a62ff0a2472a0fa1b8eaabcb57c59b58afa42a22831dc141400b6e0cf2b65ce3"
+    },
+    {
+      "path": "models/qwen_base/chat_template.jinja",
+      "bytes": 2630,
+      "sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326"
+    },
+    {
+      "path": "models/sft_final/adapter_config.json",
+      "bytes": 1344,
+      "sha256": "b3f9eeb6197f46c2d053004bf7a509508e5fab6cc04e2c157d9ca43f24267a24"
+    },
+    {
+      "path": "models/sft_final/adapter_model.safetensors",
+      "bytes": 264308896,
+      "sha256": "c5d02e98aa741d5d740b0953bfa3eb01f0ea4a6c989ac76bd4b4d6c768e34cdd"
+    },
+    {
+      "path": "models/sft_final/chat_template.jinja",
+      "bytes": 2630,
+      "sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326"
+    },
+    {
+      "path": "models/sft_final/tokenizer.json",
+      "bytes": 11422650,
+      "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506"
+    },
+    {
+      "path": "models/sft_final/tokenizer_config.json",
+      "bytes": 695,
+      "sha256": "e7979df876a7bccca3d4300c252ba4a13657c7ac23e62a98498c8b56dfac39ab"
+    },
+    {
+      "path": "models/sft_2400/adapter_config.json",
+      "bytes": 1344,
+      "sha256": "a3912b506aa5d6749b1ccc21f16ecd1ec1935a843895503f6624fc07e562f05f"
+    },
+    {
+      "path": "models/sft_2400/adapter_model.safetensors",
+      "bytes": 264308896,
+      "sha256": "40db1aa572a2f62702119800053c1f38405a770a5af043b9e22e6727f3b16836"
+    },
+    {
+      "path": "models/sft_2400/chat_template.jinja",
+      "bytes": 2630,
+      "sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326"
+    },
+    {
+      "path": "models/sft_2400/tokenizer.json",
+      "bytes": 11422650,
+      "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506"
+    },
+    {
+      "path": "models/sft_2400/tokenizer_config.json",
+      "bytes": 695,
+      "sha256": "e7979df876a7bccca3d4300c252ba4a13657c7ac23e62a98498c8b56dfac39ab"
+    },
+    {
+      "path": "models/dpo25/adapter_config.json",
+      "bytes": 1344,
+      "sha256": "78a1624a882b3e75b30bac623d16e8920edc5292d5941de4d2fb84ae1d63d6ff"
+    },
+    {
+      "path": "models/dpo25/adapter_model.safetensors",
+      "bytes": 264308896,
+      "sha256": "a4bc05daac8c11f1507937f12c3b811c7ba2bc2573003ad145077bcf3b85f8ca"
+    },
+    {
+      "path": "models/dpo25/chat_template.jinja",
+      "bytes": 2630,
+      "sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326"
+    },
+    {
+      "path": "models/dpo25/tokenizer.json",
+      "bytes": 11422650,
+      "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506"
+    },
+    {
+      "path": "models/dpo25/tokenizer_config.json",
+      "bytes": 693,
+      "sha256": "3d1614cb194c7710b666fb6ba7b4a8fecff340889ff8db4bf6592ca249fa299f"
+    },
+    {
+      "path": "models/dpo75/adapter_config.json",
+      "bytes": 1344,
+      "sha256": "78a1624a882b3e75b30bac623d16e8920edc5292d5941de4d2fb84ae1d63d6ff"
+    },
+    {
+      "path": "models/dpo75/adapter_model.safetensors",
+      "bytes": 264308896,
+      "sha256": "d69d6e82d7687d351c901bfb5bb2d42cde71000312aada11cf1d59a557e8bb43"
+    },
+    {
+      "path": "models/dpo75/chat_template.jinja",
+      "bytes": 2630,
+      "sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326"
+    },
+    {
+      "path": "models/dpo75/tokenizer.json",
+      "bytes": 11422650,
+      "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506"
+    },
+    {
+      "path": "models/dpo75/tokenizer_config.json",
+      "bytes": 693,
+      "sha256": "3d1614cb194c7710b666fb6ba7b4a8fecff340889ff8db4bf6592ca249fa299f"
+    },
+    {
+      "path": "models/span/checkpoints/step-0001800/state.pt",
+      "bytes": 1422030251,
+      "sha256": "4768f451c39d2a4680d1a45d2e2af0aba5b76d005e233be89293835dfbcf43cc"
+    },
+    {
+      "path": "models/span/tokenizer/tokenizer.json",
+      "bytes": 5384185,
+      "sha256": "fc772d6bde5b6d1867ddd610537734dfb389cad414f812b712085c5c1f536ea7"
+    },
+    {
+      "path": "models/span/tokenizer/tokenizer_config.json",
+      "bytes": 414,
+      "sha256": "070d9551937f021287c5c3f4988ce102258f51afcd930bf8cb22fae7bc28d9c5"
+    },
+    {
+      "path": "models/cev/best.pt",
+      "bytes": 1421606279,
+      "sha256": "2871f6fb1c9d40f76870f09eaab2bfe056351f76432da9c3bb7ac92174102332"
+    },
+    {
+      "path": "models/cev/tokenizer/merges.txt",
+      "bytes": 1369443,
+      "sha256": "61f573509477d178c8c2536b4d4ad70124a9569fdd216745959a0d0ea94beb7e"
+    },
+    {
+      "path": "models/cev/tokenizer/special_tokens_map.json",
+      "bytes": 958,
+      "sha256": "f23c8e6099631c233c16d9bf8dab198f610826cdd1b358f270f6d55c1863e857"
+    },
+    {
+      "path": "models/cev/tokenizer/tokenizer.json",
+      "bytes": 5384180,
+      "sha256": "ddc469e9e9a5e6cfb24f11130a75b7ede2e5f89ffcfd3136d3f0c9555d84d771"
+    },
+    {
+      "path": "models/cev/tokenizer/tokenizer_config.json",
+      "bytes": 1270,
+      "sha256": "5502031564b411b1129670c29571023050344d9f952bdec85fa46ea0451d4d81"
+    },
+    {
+      "path": "models/cev/tokenizer/vocab.json",
+      "bytes": 1711112,
+      "sha256": "3bc069a1255919c20901d5f9a6c598c90edc3c03d35a26e02fcce31e2217dce7"
+    },
+    {
+      "path": "models/router/schema.json",
+      "bytes": 8776,
+      "sha256": "7571c7d8222e39a8865b6d521a9ba44f54b3f726087b590c4a4b0f3d52d7e552"
+    },
+    {
+      "path": "models/router/folds.json",
+      "bytes": 1583874,
+      "sha256": "cdac84942ea27621dc7941f14ad5e07a4b7110576d9ff0a665c7f8347e60b8d7"
+    },
+    {
+      "path": "models/router/mlp/fold_0/model.pt",
+      "bytes": 61949,
+      "sha256": "700760188dbdc7e3e0758ed2b24da9e924921c2ac2396c217627ca15ca3e32a6"
+    },
+    {
+      "path": "models/router/mlp/fold_0/preprocessor.pkl",
+      "bytes": 14957,
+      "sha256": "7d49556725a849a58f8d98c918418105ef3a9fbaea44715f3059a92a3904e98e"
+    },
+    {
+      "path": "models/router/mlp/fold_0/result.json",
+      "bytes": 92519,
+      "sha256": "01dd829b56a3320fb757551ec1c69aeaa1c3260dd7a8159bcc074c48bb81b8a8"
+    },
+    {
+      "path": "models/router/transformer/fold_0/model.pt",
+      "bytes": 327563,
+      "sha256": "d6c0a211d8e9074fd2efb95c3c1bcc04386f0f0a1eef75855d73d43f3975cbc4"
+    },
+    {
+      "path": "models/router/transformer/fold_0/preprocessor.pkl",
+      "bytes": 14957,
+      "sha256": "7d49556725a849a58f8d98c918418105ef3a9fbaea44715f3059a92a3904e98e"
+    },
+    {
+      "path": "models/router/transformer/fold_0/result.json",
+      "bytes": 92283,
+      "sha256": "fb509934a1f0b409ab3c3ccda38d456580d9e12df942bb6a6f2f93604d863879"
+    },
+    {
+      "path": "models/router/catboost/fold_0/model.cbm",
+      "bytes": 108156,
+      "sha256": "7911a147b065c17e41d6263be4ae1b86d82df3bab12497069851712e7adcb913"
+    },
+    {
+      "path": "models/router/catboost/fold_0/result.json",
+      "bytes": 100832,
+      "sha256": "ee28f5c476ac3a4bde6437b19439eabb98f0e3708386d6cbaad958af33442f18"
+    },
+    {
+      "path": "models/router/blend/fold_0/result.json",
+      "bytes": 73388,
+      "sha256": "fed1b5012df5f537fd1766bf0e90d9b07ad0795fa021e59d4a3910f8aed2fd91"
+    },
+    {
+      "path": "models/router/mlp/fold_1/model.pt",
+      "bytes": 62013,
+      "sha256": "793cb2bba0f6a50c6c48caee35127c2f59859e1922ed71495ae3040399bf89a1"
+    },
+    {
+      "path": "models/router/mlp/fold_1/preprocessor.pkl",
+      "bytes": 14957,
+      "sha256": "171b92c17b0c2c58fc70d3e4e5aa553b31c96f0e85031e69fec0bd1c6d4e19aa"
+    },
+    {
+      "path": "models/router/mlp/fold_1/result.json",
+      "bytes": 92415,
+      "sha256": "9c0426788a810c81c22f8cca14fdd235d767ad466894d9f408e922e5815082d2"
+    },
+    {
+      "path": "models/router/transformer/fold_1/model.pt",
+      "bytes": 327499,
+      "sha256": "4de50b864fa3e2b906ed2bca44d932aada8349bc6c37551e0539657238ab252c"
+    },
+    {
+      "path": "models/router/transformer/fold_1/preprocessor.pkl",
+      "bytes": 14957,
+      "sha256": "171b92c17b0c2c58fc70d3e4e5aa553b31c96f0e85031e69fec0bd1c6d4e19aa"
+    },
+    {
+      "path": "models/router/transformer/fold_1/result.json",
+      "bytes": 92025,
+      "sha256": "0ecbe552c39d000c8a612f6e430408244efaf12e7f1c0445fcf28ff5761767b3"
+    },
+    {
+      "path": "models/router/catboost/fold_1/model.cbm",
+      "bytes": 109548,
+      "sha256": "555ae1f0c255cf61509d73ac6a19e9a7f3bd5a727b1972ee6163486a0c7132c5"
+    },
+    {
+      "path": "models/router/catboost/fold_1/result.json",
+      "bytes": 100530,
+      "sha256": "cd3835873a6f036ea22bbd2de48aaaafdaa9d153dbda224a29dc458f5f535a18"
+    },
+    {
+      "path": "models/router/blend/fold_1/result.json",
+      "bytes": 73396,
+      "sha256": "d01d8f8b6870a9038c16ef0c2669fb0330d39e79b51c11ae26ab43a6e28753d2"
+    },
+    {
+      "path": "models/router/mlp/fold_2/model.pt",
+      "bytes": 62077,
+      "sha256": "13abd3480665574efa3e50c0abe3ddedf15a1bd17083b89f891bb031ac94512e"
+    },
+    {
+      "path": "models/router/mlp/fold_2/preprocessor.pkl",
+      "bytes": 14957,
+      "sha256": "0019efb36b91c2e5aa7b50e4615b0386d5d2873cd9615d6007380bec6cb4fa24"
+    },
+    {
+      "path": "models/router/mlp/fold_2/result.json",
+      "bytes": 92811,
+      "sha256": "140818b8149430fcd40a5a6ac09bdddaec7a7ce9b9508438ca78fdabac7caab3"
+    },
+    {
+      "path": "models/router/transformer/fold_2/model.pt",
+      "bytes": 327627,
+      "sha256": "4115f867abbf5d8b28b2e85886d37f86de443354b71f21c99c5596bfe48cfed9"
+    },
+    {
+      "path": "models/router/transformer/fold_2/preprocessor.pkl",
+      "bytes": 14957,
+      "sha256": "0019efb36b91c2e5aa7b50e4615b0386d5d2873cd9615d6007380bec6cb4fa24"
+    },
+    {
+      "path": "models/router/transformer/fold_2/result.json",
+      "bytes": 92493,
+      "sha256": "7577f3f7a65119f15a25329527b20fc9e77d41c44aff94dbab181e8eddfb2ced"
+    },
+    {
+      "path": "models/router/catboost/fold_2/model.cbm",
+      "bytes": 46140,
+      "sha256": "60831608d7e3c32e5d7e6e44d68823d08ee29e30e3fd4d839ec9f359e441ec6b"
+    },
+    {
+      "path": "models/router/catboost/fold_2/result.json",
+      "bytes": 100680,
+      "sha256": "b440ab01076d94f51948424e94c366dff469e375324cc8664e9cffcbc8bb088f"
+    },
+    {
+      "path": "models/router/blend/fold_2/result.json",
+      "bytes": 73392,
+      "sha256": "02b9dbbf6eea9bd61bd8d1848badecda2f798f827efa0da8719082ecd78fbf3a"
+    },
+    {
+      "path": "models/router/mlp/fold_3/model.pt",
+      "bytes": 61949,
+      "sha256": "6ffd07aa86a41139921d35d8db87689d426051b58525ac2084ebfd44ee9079ed"
+    },
+    {
+      "path": "models/router/mlp/fold_3/preprocessor.pkl",
+      "bytes": 14957,
+      "sha256": "799563fa343d841f3eb227c9d654db297e72af323947d7af21535b2b297e0a38"
+    },
+    {
+      "path": "models/router/mlp/fold_3/result.json",
+      "bytes": 92449,
+      "sha256": "223d726ad71104ed95876c842d50b2a2ea44be95a14c7a016635ddc2d54ccc4f"
+    },
+    {
+      "path": "models/router/transformer/fold_3/model.pt",
+      "bytes": 327627,
+      "sha256": "4b7d61c9d50d7cb184dc1b26d6ddd6092b703bbfd8b7503ddce92ca14490864a"
+    },
+    {
+      "path": "models/router/transformer/fold_3/preprocessor.pkl",
+      "bytes": 14957,
+      "sha256": "799563fa343d841f3eb227c9d654db297e72af323947d7af21535b2b297e0a38"
+    },
+    {
+      "path": "models/router/transformer/fold_3/result.json",
+      "bytes": 92611,
+      "sha256": "737c3ad9b114c2128b6c35a5c3717eb6233b81eeffce1762f3b57246048c877f"
+    },
+    {
+      "path": "models/router/catboost/fold_3/model.cbm",
+      "bytes": 46412,
+      "sha256": "db8ea6aa272ea23405f02e2916c774d56889b599e31e717d2df62a7adb9a5b95"
+    },
+    {
+      "path": "models/router/catboost/fold_3/result.json",
+      "bytes": 100808,
+      "sha256": "514d9da209e59c57ca8d6b9e3400684ea0f1f0933ccb746056bf7c7b8392a610"
+    },
+    {
+      "path": "models/router/blend/fold_3/result.json",
+      "bytes": 73408,
+      "sha256": "2d88e5157a4162095c97216ae33d71c9900c33c70ea351b8e24fdf2034dfa926"
+    },
+    {
+      "path": "models/router/mlp/fold_4/model.pt",
+      "bytes": 61949,
+      "sha256": "de274c0c0f9dc433bec03a763952b2319e9d1f3a08cd4d134f4a3dc0769721dd"
+    },
+    {
+      "path": "models/router/mlp/fold_4/preprocessor.pkl",
+      "bytes": 14957,
+      "sha256": "21c7e8dc4863d72683e6f8b1e8dfaf20706f8cd9d3d327c6410d0cd2e89b418c"
+    },
+    {
+      "path": "models/router/mlp/fold_4/result.json",
+      "bytes": 92683,
+      "sha256": "c9980b193cd8839b20f1745785bdc03013689e3cb6fdd0850ae7ba20a86bf120"
+    },
+    {
+      "path": "models/router/transformer/fold_4/model.pt",
+      "bytes": 327563,
+      "sha256": "140a129faa4bd7f3f9dbfe74bfd3ec02db23bace7f539fe86f2c7c0676a4947a"
+    },
+    {
+      "path": "models/router/transformer/fold_4/preprocessor.pkl",
+      "bytes": 14957,
+      "sha256": "21c7e8dc4863d72683e6f8b1e8dfaf20706f8cd9d3d327c6410d0cd2e89b418c"
+    },
+    {
+      "path": "models/router/transformer/fold_4/result.json",
+      "bytes": 92463,
+      "sha256": "f902c2fda6a490d8e21a2ad67f25dac5dbf2b29b7c900a256c3001c6cb6bbd6c"
+    },
+    {
+      "path": "models/router/catboost/fold_4/model.cbm",
+      "bytes": 109180,
+      "sha256": "4f5604dea9d54e1525dd00c2ee548df313c5cf5875902bd4ecf264db3f1f9618"
+    },
+    {
+      "path": "models/router/catboost/fold_4/result.json",
+      "bytes": 101016,
+      "sha256": "3c1ec3f24348cd920b5ad2473a3259ab1c015f12fb07cee8c9179a90fbeadf67"
+    },
+    {
+      "path": "models/router/blend/fold_4/result.json",
+      "bytes": 73396,
+      "sha256": "93eb333bd80fa276e13059653eff34eee5fe8d12a69530b7383407cddaacc77e"
+    }
+  ]
+}

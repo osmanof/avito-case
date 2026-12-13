@@ -1,0 +1,16 @@
+[project]
+name = "avito-price-extraction"
+version = "0.1.0"
+description = "Neural Router Blend for dialogue price extraction"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "huggingface-hub>=1,<3",
+  "torch>=2.8,<3", "transformers>=5.18,<6", "numpy>=2,<3",
+  "pandas>=2,<4", "scikit-learn>=1.6,<2", "catboost>=1.2,<2",
+  "peft>=0.22,<1", "datasets>=4,<6", "accelerate>=1,<2",
+  "pyyaml>=6,<7", "tqdm>=4.66,<5", "safetensors>=0.4,<1",
+]
+[project.optional-dependencies]
+sft-training = ["unsloth==2026.12.8; sys_platform == 'linux'", "trl==1.0.0"]
+[tool.uv]
+package = false

@@ -1,0 +1,5 @@
+{
+  "base_model": "Qwen/Qwen3-4B-Instruct-2507",
+  "expected_sft_final_adapter_fingerprint": "791bef895fa755c4cf080e6fd38b4c2d6c7f444ce7f3d49437145ad3d667c68a",
+  "source": "Previously trained SFT Final, unchanged"
+}

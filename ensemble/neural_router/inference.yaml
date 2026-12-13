@@ -1,0 +1,6 @@
+input: data/test.csv
+experts:
+  final: ensemble/neural_router/deployment/qwen_final/answer_details.csv
+  checkpoint_2400: ensemble/neural_router/deployment/qwen_2400/answer_details.csv
+  dpo25: ensemble/neural_router/deployment/dpo25/answer_details.csv
+  dpo75: ensemble/neural_router/deployment/dpo75/answer_details.csv

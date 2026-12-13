@@ -1,0 +1,38 @@
+seed: 42
+base_config: ensemble/meta/config.yaml
+folds_file: models/router/folds.json
+span_file: candidates/span_predictor/artifacts/validation_exports/span_checkpoint_1800_val_top10.jsonl
+validation: data/val.csv
+sft_final: candidates/span_predictor/artifacts/validation_exports/qwen_final_val.csv
+sft_2400: candidates/span_predictor/artifacts/validation_exports/qwen_checkpoint_2400_val.csv
+dpo25: candidates/dpo/artifacts/gap10/dpo_gap10/evaluation/dpo_25/val_predictions.csv
+dpo75: candidates/dpo/artifacts/gap10/dpo_gap10/evaluation/dpo_75/val_predictions.csv
+cev: scoring/cross_encoder/external_validation/cev_val_scores.jsonl
+teacher_features: ensemble/meta/results_teacher/pairs_with_teacher.pkl
+teacher_schema: ensemble/meta/results_teacher/feature_schema.json
+train_mining: candidates/dpo/artifacts/runpod_mining/dpo_preparation/mining/eligible_train.csv
+train_final_predictions: candidates/dpo/artifacts/runpod_mining/dpo_preparation/mining/generation/train_final_predictions.csv
+output_dir: models/router
+experiment_cutoff: null
+submission_deadline: '2026-12-13T23:00:00+03:00'
+threads: 4
+router:
+  hidden_dim: 64
+  mlp_hidden2: 32
+  transformer_layers: 2
+  attention_heads: 4
+  feedforward_dim: 128
+  dropout: 0.15
+  weight_decay: 0.01
+  learning_rates: [0.001, 0.0003]
+  max_epochs: 70
+  patience: 6
+  batch_size: 128
+  max_grad_norm: 1.0
+  input_clip: 8.0
+bootstrap:
+  repetitions: 5000
+  seed: 1703
+  batch_size: 128
+  confidence: 0.95
+  family_comparisons: 6

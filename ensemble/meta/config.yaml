@@ -1,0 +1,52 @@
+seed: 42
+archive: candidates/span_predictor/artifacts/validation_exports/validation_predictions_all_models.zip
+validation: data/val.csv
+cev_scores: scoring/cross_encoder/external_validation/cev_val_scores.jsonl
+prepared_dir: ensemble/meta/prepared
+output_dir: ensemble/meta/results
+verticals: [Goods, Realty, Transport, Services]
+none_candidate: NONE
+qwen_files:
+  checkpoint_2400: qwen_checkpoint_2400_val.csv
+  final: qwen_final_val.csv
+span_file: span_checkpoint_1800_val_top10.jsonl
+historical_qwen_policy:
+  Goods: final
+  Realty: checkpoint_2400
+  Transport: final
+  Services: final
+cv:
+  outer_splits: 5
+  inner_splits: 3
+  threshold_grid: [-2.0, -1.0, -0.5, 0.0, 0.5, 1.0, 2.0]
+catboost:
+  thread_count: 4
+  learning_rate: 0.05
+  random_strength: 1.0
+  bootstrap_type: Bayesian
+  bagging_temperature: 1.0
+  border_count: 32
+  grid:
+    - {depth: 3, l2_leaf_reg: 20.0, iterations: 160}
+    - {depth: 4, l2_leaf_reg: 40.0, iterations: 160}
+    - {depth: 5, l2_leaf_reg: 60.0, iterations: 160}
+ranker:
+  loss_function: YetiRank
+  iterations: 160
+logistic:
+  C_grid: [0.03, 0.1, 1.0]
+  max_iter: 1500
+  solver: lbfgs
+sample_weight: equal_dialogue
+experiments:
+  - {name: top3_no_cev, pool: top3, model: catboost, drop: [cev]}
+  - {name: top3_with_cev, pool: top3, model: catboost, drop: []}
+  - {name: top10_no_cev, pool: top10, model: catboost, drop: [cev]}
+  - {name: top10_with_cev_missing, pool: top10, model: catboost, drop: []}
+  - {name: top10_ranker, pool: top10, model: ranker, drop: []}
+  - {name: top10_logistic, pool: top10, model: logistic, drop: []}
+ablations:
+  enabled: true
+  fixed_params: {depth: 4, l2_leaf_reg: 40.0, iterations: 160}
+  dropped_families: [cev, qwen, span, presence, agreement, margins, candidate, dialogue, vertical]
+  threshold: 0.0
