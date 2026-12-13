@@ -5,8 +5,8 @@ from .prepare import read_csv
 from .inference_data import old_pool
 from ensemble.meta.common import jsonl,write_json
 
-def sources(root):
- settings=__import__('yaml').safe_load(Path('ensemble/neural_router/inference.yaml').read_text())
+def sources(root,config_path='ensemble/neural_router/inference.yaml'):
+ settings=__import__('yaml').safe_load(Path(config_path).read_text())
  rows=read_csv(settings['input'])
  experts={name:{x['chat_id']:x for x in read_csv(path)} for name,path in settings['experts'].items()}
  ids={r['chat_id'] for r in rows}
@@ -18,7 +18,7 @@ def sources(root):
 CEV='ensemble/neural_router/deployment/cev_cache.jsonl'
 
 def main():
- p=argparse.ArgumentParser();p.add_argument('--span',default='ensemble/neural_router/deployment/span_test/predictions.jsonl');a=p.parse_args();root=Path('ensemble/neural_router/deployment');root.mkdir(parents=True,exist_ok=True);rows,experts=sources(root);spans={r['chat_id']:r for r in jsonl(a.span)};assert set(spans)=={r['chat_id'] for r in rows};pool=old_pool(rows,experts,spans);cev={(r['chat_id'],r['candidate']):r for r in (jsonl(CEV) if Path(CEV).exists() else [])};missing=[];known=[]
+ p=argparse.ArgumentParser();p.add_argument('--root',default='ensemble/neural_router/deployment');p.add_argument('--sources-config',default='ensemble/neural_router/inference.yaml');p.add_argument('--span',default='ensemble/neural_router/deployment/span_test/predictions.jsonl');a=p.parse_args();root=Path(a.root);root.mkdir(parents=True,exist_ok=True);rows,experts=sources(root,a.sources_config);spans={r['chat_id']:r for r in jsonl(a.span)};assert set(spans)=={r['chat_id'] for r in rows};pool=old_pool(rows,experts,spans);cev={(r['chat_id'],r['candidate']):r for r in (jsonl(root/'cev_cache.jsonl') if (root/'cev_cache.jsonl').exists() else [])};missing=[];known=[]
  with open(root/'teacher_candidates.jsonl','w') as f:
   for r in rows:
    id=r['chat_id'];f.write(json.dumps(dict(chat_id=id,candidates=pool[id]),ensure_ascii=False)+'\n');unknown=[]

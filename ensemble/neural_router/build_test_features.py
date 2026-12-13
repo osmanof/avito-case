@@ -7,8 +7,8 @@ from .deployment_inputs import sources
 from .inference_data import build,teacher_frame_from_scores,old_pool
 
 def main():
- p=argparse.ArgumentParser();p.add_argument('--config',default='ensemble/neural_router/config.yaml');a=p.parse_args();settings=config(a.config)
- root=Path('ensemble/neural_router/deployment');rows,experts=sources(root);assert all('target' not in r for r in rows);spans={r['chat_id']:r for r in jsonl(root/'span_test/predictions.jsonl')};records=jsonl(root/'teacher_test/qwen_teacher_forced_val_scores.jsonl');pool=old_pool(rows,experts,spans)
+ p=argparse.ArgumentParser();p.add_argument('--root',default='ensemble/neural_router/deployment');p.add_argument('--sources-config',default='ensemble/neural_router/inference.yaml');p.add_argument('--config',default='ensemble/neural_router/config.yaml');a=p.parse_args();settings=config(a.config)
+ root=Path(a.root);rows,experts=sources(root,a.sources_config);assert all('target' not in r for r in rows);spans={r['chat_id']:r for r in jsonl(root/'span_test/predictions.jsonl')};records=jsonl(root/'teacher_test/qwen_teacher_forced_val_scores.jsonl');pool=old_pool(rows,experts,spans)
  assert {r['chat_id'] for r in records}=={r['chat_id'] for r in rows} and len(records)==len(rows)
  for r in records:assert [c['text'] for c in r['candidates']]==pool[r['chat_id']]
  teacher,schema=teacher_frame_from_scores(rows,experts,spans,records);cev={}

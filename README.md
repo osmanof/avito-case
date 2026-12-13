@@ -92,9 +92,19 @@ uv run python download_models.py
 
 Для воспроизведения итогового решения повторное обучение моделей не требуется.
 
-Порядок запуска компонентов и параметры инференса описаны в [ensemble/README.md](ensemble/README.md).
+```bash
+uv run python inference.py
+```
 
-Результат сохраняется в `ensemble/neural_router/deployment/final/answer.csv` в формате `chat_id,target_price`.
+Входной файл по умолчанию — `data/test.csv`, результат — `answer.csv` в корне репозитория в формате `chat_id,target_price`. Недостающие веса скачиваются автоматически.
+
+Для другого входного файла и пути результата:
+
+```bash
+uv run python inference.py --input data/test.csv --output answer.csv
+```
+
+Для продолжения прерванного запуска добавьте `--resume`. Промежуточные результаты используются только для того же входного файла, весов и конфигураций.
 
 ### Обучение
 
